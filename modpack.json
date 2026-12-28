@@ -2,7 +2,7 @@
   "mcVersion": "1.21.1",
   "neoForgeVersion": "21.1.248",
   "javaVersion": 21,
-  "profileName": "규민 서버",
+  "profileName": "GyuminServer",
   "memoryMb": 4096,
   "downloadEnabled": true,
   "disabledMessage": "지금은 서버를 운영하지 않아 모드를 다운로드할 수 없습니다.",
