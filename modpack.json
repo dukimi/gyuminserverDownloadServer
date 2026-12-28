@@ -1,0 +1,18 @@
+{
+  "mcVersion": "1.21.1",
+  "neoForgeVersion": "21.1.248",
+  "javaVersion": 21,
+  "profileName": "규민 서버",
+  "memoryMb": 4096,
+  "notice": "",
+  "minInstallerVersion": "2.0.0",
+  "latestInstallerVersion": "2.0.0",
+  "installerUrl": "",
+  "mods": [
+    {
+      "name": "모드 이름",
+      "url": "https://cdn.modrinth.com/data/프로젝트ID/versions/버전ID/파일명.jar"
+    }
+  ],
+  "files": []
+}
