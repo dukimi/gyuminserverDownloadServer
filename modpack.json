@@ -6,7 +6,7 @@
   "memoryMb": 4096,
   "downloadEnabled": true,
   "disabledMessage": "지금은 서버를 운영하지 않아 모드를 다운로드할 수 없습니다.",
-  "notice": "모드 자동 설치기입니다",
+  "notice": "",
   "minInstallerVersion": "2.0.0",
   "latestInstallerVersion": "2.0.0",
   "installerUrl": "",
