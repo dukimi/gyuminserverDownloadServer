@@ -6,7 +6,7 @@
   "memoryMb": 4096,
   "downloadEnabled": true,
   "disabledMessage": "지금은 서버를 운영하지 않아 모드를 다운로드할 수 없습니다.",
-  "notice": "",
+  "notice": "두킴이가 만들었습니다 잘 이용해주세요",
   "minInstallerVersion": "2.0.0",
   "latestInstallerVersion": "2.0.0",
   "installerUrl": "",
