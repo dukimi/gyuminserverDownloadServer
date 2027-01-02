@@ -10,6 +10,7 @@
   "minInstallerVersion": "2.0.0",
   "latestInstallerVersion": "2.0.0",
   "installerUrl": "",
+  "profileIcon": "https://raw.githubusercontent.com/dukimi/gyuminserverDownloadServer/main/icon.png",
   "mods": [
     {
       "name": "Sodium",
